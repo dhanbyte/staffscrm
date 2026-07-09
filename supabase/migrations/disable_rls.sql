@@ -1,0 +1,13 @@
+-- Run this query in your Supabase SQL Editor to disable Row Level Security (RLS)
+-- This allows direct database queries from the frontend without using Supabase Auth.
+
+ALTER TABLE users DISABLE ROW LEVEL SECURITY;
+ALTER TABLE teams DISABLE ROW LEVEL SECURITY;
+ALTER TABLE team_members DISABLE ROW LEVEL SECURITY;
+ALTER TABLE departments DISABLE ROW LEVEL SECURITY;
+ALTER TABLE tasks DISABLE ROW LEVEL SECURITY;
+ALTER TABLE task_assignees DISABLE ROW LEVEL SECURITY;
+ALTER TABLE task_comments DISABLE ROW LEVEL SECURITY;
+ALTER TABLE task_attachments DISABLE ROW LEVEL SECURITY;
+ALTER TABLE notifications DISABLE ROW LEVEL SECURITY;
+ALTER TABLE user_scores DISABLE ROW LEVEL SECURITY;
